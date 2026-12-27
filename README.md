@@ -1,5 +1,7 @@
 # Logic Apps Standard - Liquid validator and runner
 
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sahinozd)
+
 `la-liquid` validates Liquid maps and runs them **exactly like the Azure Logic Apps Liquid action**, without deploying anything. Use it on your machine, in Azure DevOps and in GitHub Actions.
 
 ```text
@@ -118,6 +120,10 @@ The Logic Apps Standard runtime (workflow extension bundle 1.170.91) runs Liquid
 ## Releases
 
 A release is created when a version tag (`v1.2.3`) is pushed: NuGet packages on NuGet.org and GitHub Packages, executables for six platforms, and checksums. What changed is in the [changelog](CHANGELOG.md).
+
+## ☕ Support
+
+If you find this project useful, consider [buying me a coffee](https://ko-fi.com/sahinozd). It helps keep the project maintained.
 
 ## License
 
